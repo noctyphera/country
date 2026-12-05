@@ -26,9 +26,10 @@ async def main() -> None:
     if not settings.bot_token:
         raise SystemExit("BOT_TOKEN is required. Copy .env.example to .env and configure the bot token.")
     database = Database(settings.database_url)
+    PROXY_URL = "http://proxy.server:3128"
     bot = Bot(
         settings.bot_token,
-        session=AiohttpSession(timeout=RULES["ui"]["request_timeout"]),
+        session=AiohttpSession(proxy=PROXY_URL, timeout=RULES["ui"]["request_timeout"]),
         default=DefaultBotProperties(parse_mode=ParseMode.HTML),
     )
     dispatcher = Dispatcher()
