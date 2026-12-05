@@ -1,0 +1,14 @@
+{
+  "small_business": {
+    "name": "Предприятие",
+    "open_money": 120000,
+    "open_cost": {"wood": 50000, "stone": 35000},
+    "max_level": 10,
+    "cycle_seconds": 300,
+    "income_base": 3500,
+    "income_per_level": 4000,
+    "storage_cycles": 24,
+    "upgrade_money": 75000,
+    "upgrade_cost": {"wood": 35000, "stone": 25000}
+  }
+}

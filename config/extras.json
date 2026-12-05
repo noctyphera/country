@@ -1,0 +1,1270 @@
+{
+  "military_economy": {
+    "power_per_production": 0.15,
+    "minimum_power": 20,
+    "hunger_min": 70,
+    "production_bonus": 0.05,
+    "export_bonus": 0.05,
+    "rocket_risk_reduction": 0.03,
+    "contract_hours": 3,
+    "contract_reward_cycles": 4,
+    "contract_min_reward": 1000,
+    "contract_max_reward": 25000000000000
+  },
+  "industry": {
+    "max_level": 10,
+    "output_bonus_per_level": 0.15,
+    "upgrade_money": 15000,
+    "upgrade_cost": {
+      "wood": 600,
+      "stone": 400,
+      "iron": 100
+    }
+  },
+  "crypto": {
+    "name": "OrbitCoin",
+    "scale": 1000000,
+    "start_price": 1000,
+    "min_price": 100,
+    "max_price": 10000,
+    "max_step": 0.02,
+    "mean_reversion": 0.02,
+    "spread": 0.03,
+    "cooldown_seconds": 600,
+    "history_size": 30
+  },
+  "daily_bonus": {
+    "minimum_money": 1000,
+    "maximum_money": 2000000,
+    "production_factor": 0.5,
+    "scale_unit": 5000,
+    "max_scale": 10,
+    "resources": {
+      "wood": 100,
+      "stone": 100,
+      "food": 150,
+      "water": 150
+    },
+    "case": "supply",
+    "premium_threshold": 20000
+  },
+  "properties": {
+    "sportcar": {
+      "name": "Mazda MX-5",
+      "category": "sportcar",
+      "tier": 1,
+      "price": 150000,
+      "resale_share": 0.75,
+      "image": "properties/sportcar.jpg"
+    },
+    "sportcar_02": {
+      "name": "Toyota GR Supra",
+      "category": "sportcar",
+      "tier": 2,
+      "price": 622000,
+      "resale_share": 0.75,
+      "image": "properties/sportcar/tier_02.jpg"
+    },
+    "sportcar_03": {
+      "name": "BMW M4 Competition",
+      "category": "sportcar",
+      "tier": 3,
+      "price": 2579000,
+      "resale_share": 0.75,
+      "image": "properties/sportcar/tier_03.jpg"
+    },
+    "sportcar_04": {
+      "name": "Porsche 911 Carrera",
+      "category": "sportcar",
+      "tier": 4,
+      "price": 10696000,
+      "resale_share": 0.75,
+      "image": "properties/sportcar/tier_04.jpg"
+    },
+    "sportcar_05": {
+      "name": "Mercedes-AMG GT",
+      "category": "sportcar",
+      "tier": 5,
+      "price": 44355000,
+      "resale_share": 0.75,
+      "image": "properties/sportcar/tier_05.jpg"
+    },
+    "sportcar_06": {
+      "name": "Audi R8 V10",
+      "category": "sportcar",
+      "tier": 6,
+      "price": 183931000,
+      "resale_share": 0.75,
+      "image": "properties/sportcar/tier_06.jpg"
+    },
+    "sportcar_07": {
+      "name": "McLaren 720S",
+      "category": "sportcar",
+      "tier": 7,
+      "price": 762725000,
+      "resale_share": 0.75,
+      "image": "properties/sportcar/tier_07.jpg"
+    },
+    "sportcar_08": {
+      "name": "Ferrari SF90 Stradale",
+      "category": "sportcar",
+      "tier": 8,
+      "price": 3162868000,
+      "resale_share": 0.75,
+      "image": "properties/sportcar/tier_08.jpg"
+    },
+    "sportcar_09": {
+      "name": "Lamborghini Revuelto",
+      "category": "sportcar",
+      "tier": 9,
+      "price": 13115773000,
+      "resale_share": 0.75,
+      "image": "properties/sportcar/tier_09.jpg"
+    },
+    "sportcar_10": {
+      "name": "Bugatti Chiron",
+      "category": "sportcar",
+      "tier": 10,
+      "price": 54388456000,
+      "resale_share": 0.75,
+      "image": "properties/sportcar/tier_10.jpg"
+    },
+    "villa": {
+      "name": "Дом на холме",
+      "category": "villa",
+      "tier": 1,
+      "price": 400000,
+      "resale_share": 0.75,
+      "image": "properties/villa.jpg"
+    },
+    "villa_02": {
+      "name": "Городской таунхаус",
+      "category": "villa",
+      "tier": 2,
+      "price": 1607000,
+      "resale_share": 0.75,
+      "image": "properties/villa/tier_02.jpg"
+    },
+    "villa_03": {
+      "name": "Лофт с террасой",
+      "category": "villa",
+      "tier": 3,
+      "price": 6452000,
+      "resale_share": 0.75,
+      "image": "properties/villa/tier_03.jpg"
+    },
+    "villa_04": {
+      "name": "Загородный коттедж",
+      "category": "villa",
+      "tier": 4,
+      "price": 25915000,
+      "resale_share": 0.75,
+      "image": "properties/villa/tier_04.jpg"
+    },
+    "villa_05": {
+      "name": "Вилла у озера",
+      "category": "villa",
+      "tier": 5,
+      "price": 104084000,
+      "resale_share": 0.75,
+      "image": "properties/villa/tier_05.jpg"
+    },
+    "villa_06": {
+      "name": "Дом на побережье",
+      "category": "villa",
+      "tier": 6,
+      "price": 418036000,
+      "resale_share": 0.75,
+      "image": "properties/villa/tier_06.jpg"
+    },
+    "villa_07": {
+      "name": "Альпийское шале",
+      "category": "villa",
+      "tier": 7,
+      "price": 1678976000,
+      "resale_share": 0.75,
+      "image": "properties/villa/tier_07.jpg"
+    },
+    "villa_08": {
+      "name": "Особняк с парком",
+      "category": "villa",
+      "tier": 8,
+      "price": 6743343000,
+      "resale_share": 0.75,
+      "image": "properties/villa/tier_08.jpg"
+    },
+    "villa_09": {
+      "name": "Пентхаус над облаками",
+      "category": "villa",
+      "tier": 9,
+      "price": 27083575000,
+      "resale_share": 0.75,
+      "image": "properties/villa/tier_09.jpg"
+    },
+    "villa_10": {
+      "name": "Замок «Аврора»",
+      "category": "villa",
+      "tier": 10,
+      "price": 108776916000,
+      "resale_share": 0.75,
+      "image": "properties/villa/tier_10.jpg"
+    },
+    "yacht": {
+      "name": "Катер «Бриз»",
+      "category": "yacht",
+      "tier": 1,
+      "price": 900000,
+      "resale_share": 0.75,
+      "image": "properties/yacht.jpg"
+    },
+    "yacht_02": {
+      "name": "Крейсер «Лагуна»",
+      "category": "yacht",
+      "tier": 2,
+      "price": 3542000,
+      "resale_share": 0.75,
+      "image": "properties/yacht/tier_02.jpg"
+    },
+    "yacht_03": {
+      "name": "Яхта «Жемчужина»",
+      "category": "yacht",
+      "tier": 3,
+      "price": 13941000,
+      "resale_share": 0.75,
+      "image": "properties/yacht/tier_03.jpg"
+    },
+    "yacht_04": {
+      "name": "Катамаран «Горизонт»",
+      "category": "yacht",
+      "tier": 4,
+      "price": 54871000,
+      "resale_share": 0.75,
+      "image": "properties/yacht/tier_04.jpg"
+    },
+    "yacht_05": {
+      "name": "Яхта «Одиссея»",
+      "category": "yacht",
+      "tier": 5,
+      "price": 215960000,
+      "resale_share": 0.75,
+      "image": "properties/yacht/tier_05.jpg"
+    },
+    "yacht_06": {
+      "name": "Моторная яхта «Вега»",
+      "category": "yacht",
+      "tier": 6,
+      "price": 849976000,
+      "resale_share": 0.75,
+      "image": "properties/yacht/tier_06.jpg"
+    },
+    "yacht_07": {
+      "name": "Эксплорер «Север»",
+      "category": "yacht",
+      "tier": 7,
+      "price": 3345334000,
+      "resale_share": 0.75,
+      "image": "properties/yacht/tier_07.jpg"
+    },
+    "yacht_08": {
+      "name": "Суперъяхта «Атлас»",
+      "category": "yacht",
+      "tier": 8,
+      "price": 13166561000,
+      "resale_share": 0.75,
+      "image": "properties/yacht/tier_08.jpg"
+    },
+    "yacht_09": {
+      "name": "Мегаяхта «Нептун»",
+      "category": "yacht",
+      "tier": 9,
+      "price": 51820927000,
+      "resale_share": 0.75,
+      "image": "properties/yacht/tier_09.jpg"
+    },
+    "yacht_10": {
+      "name": "Флагман «Посейдон»",
+      "category": "yacht",
+      "tier": 10,
+      "price": 203956717500,
+      "resale_share": 0.75,
+      "image": "properties/yacht/tier_10.jpg"
+    },
+    "jet": {
+      "name": "Cessna Citation M2",
+      "category": "jet",
+      "tier": 1,
+      "price": 2000000,
+      "resale_share": 0.75,
+      "image": "properties/jet.jpg"
+    },
+    "jet_02": {
+      "name": "Embraer Phenom 300",
+      "category": "jet",
+      "tier": 2,
+      "price": 7679000,
+      "resale_share": 0.75,
+      "image": "properties/jet/tier_02.jpg"
+    },
+    "jet_03": {
+      "name": "HondaJet Elite",
+      "category": "jet",
+      "tier": 3,
+      "price": 29482000,
+      "resale_share": 0.75,
+      "image": "properties/jet/tier_03.jpg"
+    },
+    "jet_04": {
+      "name": "Cessna Citation XLS",
+      "category": "jet",
+      "tier": 4,
+      "price": 113194000,
+      "resale_share": 0.75,
+      "image": "properties/jet/tier_04.jpg"
+    },
+    "jet_05": {
+      "name": "Pilatus PC-24",
+      "category": "jet",
+      "tier": 5,
+      "price": 434600000,
+      "resale_share": 0.75,
+      "image": "properties/jet/tier_05.jpg"
+    },
+    "jet_06": {
+      "name": "Embraer Praetor 600",
+      "category": "jet",
+      "tier": 6,
+      "price": 1668612000,
+      "resale_share": 0.75,
+      "image": "properties/jet/tier_06.jpg"
+    },
+    "jet_07": {
+      "name": "Bombardier Challenger 650",
+      "category": "jet",
+      "tier": 7,
+      "price": 6406493000,
+      "resale_share": 0.75,
+      "image": "properties/jet/tier_07.jpg"
+    },
+    "jet_08": {
+      "name": "Dassault Falcon 8X",
+      "category": "jet",
+      "tier": 8,
+      "price": 24597183000,
+      "resale_share": 0.75,
+      "image": "properties/jet/tier_08.jpg"
+    },
+    "jet_09": {
+      "name": "Gulfstream G700",
+      "category": "jet",
+      "tier": 9,
+      "price": 94438794000,
+      "resale_share": 0.75,
+      "image": "properties/jet/tier_09.jpg"
+    },
+    "jet_10": {
+      "name": "Boeing Business Jet",
+      "category": "jet",
+      "tier": 10,
+      "price": 362589720000,
+      "resale_share": 0.75,
+      "image": "properties/jet/tier_10.jpg"
+    },
+    "painting": {
+      "name": "«Тихий берег»",
+      "category": "painting",
+      "tier": 1,
+      "price": 600000,
+      "resale_share": 0.75,
+      "image": "properties/painting.jpg"
+    },
+    "painting_02": {
+      "name": "«Последний трамвай»",
+      "category": "painting",
+      "tier": 2,
+      "price": 2361000,
+      "resale_share": 0.75,
+      "image": "properties/painting/tier_02.jpg"
+    },
+    "painting_03": {
+      "name": "«Сад после дождя»",
+      "category": "painting",
+      "tier": 3,
+      "price": 9294000,
+      "resale_share": 0.75,
+      "image": "properties/painting/tier_03.jpg"
+    },
+    "painting_04": {
+      "name": "«Город янтаря»",
+      "category": "painting",
+      "tier": 4,
+      "price": 36581000,
+      "resale_share": 0.75,
+      "image": "properties/painting/tier_04.jpg"
+    },
+    "painting_05": {
+      "name": "«Северное сияние»",
+      "category": "painting",
+      "tier": 5,
+      "price": 143974000,
+      "resale_share": 0.75,
+      "image": "properties/painting/tier_05.jpg"
+    },
+    "painting_06": {
+      "name": "«Лунный карнавал»",
+      "category": "painting",
+      "tier": 6,
+      "price": 566651000,
+      "resale_share": 0.75,
+      "image": "properties/painting/tier_06.jpg"
+    },
+    "painting_07": {
+      "name": "«Портрет императрицы»",
+      "category": "painting",
+      "tier": 7,
+      "price": 2230223000,
+      "resale_share": 0.75,
+      "image": "properties/painting/tier_07.jpg"
+    },
+    "painting_08": {
+      "name": "«Золотой век»",
+      "category": "painting",
+      "tier": 8,
+      "price": 8777707000,
+      "resale_share": 0.75,
+      "image": "properties/painting/tier_08.jpg"
+    },
+    "painting_09": {
+      "name": "«Рождение галактики»",
+      "category": "painting",
+      "tier": 9,
+      "price": 34547285000,
+      "resale_share": 0.75,
+      "image": "properties/painting/tier_09.jpg"
+    },
+    "painting_10": {
+      "name": "«Вечность»",
+      "category": "painting",
+      "tier": 10,
+      "price": 135971145000,
+      "resale_share": 0.75,
+      "image": "properties/painting/tier_10.jpg"
+    },
+    "watch": {
+      "name": "Casio G-Shock MR-G",
+      "category": "watch",
+      "tier": 1,
+      "price": 250000,
+      "resale_share": 0.75,
+      "image": "properties/watch.jpg"
+    },
+    "watch_02": {
+      "name": "Seiko Presage",
+      "category": "watch",
+      "tier": 2,
+      "price": 1004000,
+      "resale_share": 0.75,
+      "image": "properties/watch/tier_02.jpg"
+    },
+    "watch_03": {
+      "name": "Longines Master Collection",
+      "category": "watch",
+      "tier": 3,
+      "price": 4033000,
+      "resale_share": 0.75,
+      "image": "properties/watch/tier_03.jpg"
+    },
+    "watch_04": {
+      "name": "TAG Heuer Monaco",
+      "category": "watch",
+      "tier": 4,
+      "price": 16197000,
+      "resale_share": 0.75,
+      "image": "properties/watch/tier_04.jpg"
+    },
+    "watch_05": {
+      "name": "Omega Speedmaster",
+      "category": "watch",
+      "tier": 5,
+      "price": 65052000,
+      "resale_share": 0.75,
+      "image": "properties/watch/tier_05.jpg"
+    },
+    "watch_06": {
+      "name": "Rolex Submariner",
+      "category": "watch",
+      "tier": 6,
+      "price": 261273000,
+      "resale_share": 0.75,
+      "image": "properties/watch/tier_06.jpg"
+    },
+    "watch_07": {
+      "name": "Jaeger-LeCoultre Reverso",
+      "category": "watch",
+      "tier": 7,
+      "price": 1049360000,
+      "resale_share": 0.75,
+      "image": "properties/watch/tier_07.jpg"
+    },
+    "watch_08": {
+      "name": "Audemars Piguet Royal Oak",
+      "category": "watch",
+      "tier": 8,
+      "price": 4214589000,
+      "resale_share": 0.75,
+      "image": "properties/watch/tier_08.jpg"
+    },
+    "watch_09": {
+      "name": "Patek Philippe Nautilus",
+      "category": "watch",
+      "tier": 9,
+      "price": 16927234000,
+      "resale_share": 0.75,
+      "image": "properties/watch/tier_09.jpg"
+    },
+    "watch_10": {
+      "name": "Richard Mille RM 011",
+      "category": "watch",
+      "tier": 10,
+      "price": 67985571000,
+      "resale_share": 0.75,
+      "image": "properties/watch/tier_10.jpg"
+    },
+    "island": {
+      "name": "Остров «Коралловый»",
+      "category": "island",
+      "tier": 1,
+      "price": 10000000,
+      "resale_share": 0.75,
+      "image": "properties/island.jpg"
+    },
+    "island_02": {
+      "name": "Остров «Пальмовый»",
+      "category": "island",
+      "tier": 2,
+      "price": 35548000,
+      "resale_share": 0.75,
+      "image": "properties/island/tier_02.jpg"
+    },
+    "island_03": {
+      "name": "Остров «Лазурный»",
+      "category": "island",
+      "tier": 3,
+      "price": 126367000,
+      "resale_share": 0.75,
+      "image": "properties/island/tier_03.jpg"
+    },
+    "island_04": {
+      "name": "Остров «Изумрудный»",
+      "category": "island",
+      "tier": 4,
+      "price": 449212000,
+      "resale_share": 0.75,
+      "image": "properties/island/tier_04.jpg"
+    },
+    "island_05": {
+      "name": "Остров «Сапфировый»",
+      "category": "island",
+      "tier": 5,
+      "price": 1596868000,
+      "resale_share": 0.75,
+      "image": "properties/island/tier_05.jpg"
+    },
+    "island_06": {
+      "name": "Остров «Лунный»",
+      "category": "island",
+      "tier": 6,
+      "price": 5676575000,
+      "resale_share": 0.75,
+      "image": "properties/island/tier_06.jpg"
+    },
+    "island_07": {
+      "name": "Остров «Солнечная бухта»",
+      "category": "island",
+      "tier": 7,
+      "price": 20179187000,
+      "resale_share": 0.75,
+      "image": "properties/island/tier_07.jpg"
+    },
+    "island_08": {
+      "name": "Остров «Райский сад»",
+      "category": "island",
+      "tier": 8,
+      "price": 71733322000,
+      "resale_share": 0.75,
+      "image": "properties/island/tier_08.jpg"
+    },
+    "island_09": {
+      "name": "Архипелаг «Элизиум»",
+      "category": "island",
+      "tier": 9,
+      "price": 254998849000,
+      "resale_share": 0.75,
+      "image": "properties/island/tier_09.jpg"
+    },
+    "island_10": {
+      "name": "Архипелаг «Атлантида»",
+      "category": "island",
+      "tier": 10,
+      "price": 906474304000,
+      "resale_share": 0.75,
+      "image": "properties/island/tier_10.jpg"
+    }
+  },
+  "cases": {
+    "supply": {
+      "name": "📦 Припасы",
+      "price": 1000,
+      "drops": [
+        {
+          "weight": 55,
+          "resources": {
+            "wood": 60,
+            "stone": 40,
+            "food": 50,
+            "water": 60
+          }
+        },
+        {
+          "weight": 30,
+          "resources": {
+            "wood": 300,
+            "stone": 150,
+            "iron": 30,
+            "food": 10
+          }
+        },
+        {
+          "weight": 12,
+          "resources": {
+            "wood": 500,
+            "stone": 250,
+            "iron": 30,
+            "food": 45
+          }
+        },
+        {
+          "weight": 3,
+          "resources": {
+            "wood": 1000,
+            "stone": 400,
+            "iron": 100,
+            "food": 100,
+            "water": 15
+          }
+        }
+      ]
+    },
+    "premium": {
+      "name": "💎 Сокровища",
+      "price": 12000,
+      "drops": [
+        {
+          "weight": 55,
+          "resources": {
+            "iron": 200,
+            "gold": 70,
+            "electronics": 70
+          }
+        },
+        {
+          "weight": 30,
+          "resources": {
+            "diamond": 120,
+            "electronics": 200,
+            "gold": 50
+          }
+        },
+        {
+          "weight": 12,
+          "resources": {
+            "diamond": 200,
+            "electronics": 400,
+            "gold": 50
+          }
+        },
+        {
+          "weight": 3,
+          "resources": {
+            "diamond": 400,
+            "electronics": 600,
+            "gold": 200
+          }
+        }
+      ]
+    },
+    "military": {
+      "name": "🪖 Арсенал",
+      "price": 5000,
+      "drops": [
+        {
+          "weight": 55,
+          "units": {
+            "tank": 5
+          }
+        },
+        {
+          "weight": 30,
+          "units": {
+            "helicopter": 7
+          }
+        },
+        {
+          "weight": 12,
+          "units": {
+            "fighter": 6
+          }
+        },
+        {
+          "weight": 3,
+          "units": {
+            "fighter": 11
+          }
+        }
+      ]
+    },
+    "property": {
+      "name": "🏝 Имущество",
+      "price": 300000,
+      "drops": [
+        {
+          "weight": 33.794411798283,
+          "property": "sportcar"
+        },
+        {
+          "weight": 12.053661890122,
+          "property": "sportcar_02"
+        },
+        {
+          "weight": 0.037373820923,
+          "property": "sportcar_03"
+        },
+        {
+          "weight": 0.000115763839,
+          "property": "sportcar_04"
+        },
+        {
+          "weight": 3.58738e-07,
+          "property": "sportcar_05"
+        },
+        {
+          "weight": 2.856e-09,
+          "property": "sportcar_06"
+        },
+        {
+          "weight": 1.402e-09,
+          "property": "sportcar_07"
+        },
+        {
+          "weight": 6.89e-10,
+          "property": "sportcar_08"
+        },
+        {
+          "weight": 3.38e-10,
+          "property": "sportcar_09"
+        },
+        {
+          "weight": 1.66e-10,
+          "property": "sportcar_10"
+        },
+        {
+          "weight": 13.978901115824,
+          "property": "villa"
+        },
+        {
+          "weight": 0.255221667828,
+          "property": "villa_02"
+        },
+        {
+          "weight": 0.000901891067,
+          "property": "villa_03"
+        },
+        {
+          "weight": 3.181751e-06,
+          "property": "villa_04"
+        },
+        {
+          "weight": 1.1227e-08,
+          "property": "villa_05"
+        },
+        {
+          "weight": 1.894e-09,
+          "property": "villa_06"
+        },
+        {
+          "weight": 9.45e-10,
+          "property": "villa_07"
+        },
+        {
+          "weight": 4.72e-10,
+          "property": "villa_08"
+        },
+        {
+          "weight": 2.35e-10,
+          "property": "villa_09"
+        },
+        {
+          "weight": 1.17e-10,
+          "property": "villa_10"
+        },
+        {
+          "weight": 2.688209341656,
+          "property": "yacht"
+        },
+        {
+          "weight": 0.010302001764,
+          "property": "yacht_02"
+        },
+        {
+          "weight": 3.9465758e-05,
+          "property": "yacht_03"
+        },
+        {
+          "weight": 1.51184e-07,
+          "property": "yacht_04"
+        },
+        {
+          "weight": 2.635e-09,
+          "property": "yacht_05"
+        },
+        {
+          "weight": 1.328e-09,
+          "property": "yacht_06"
+        },
+        {
+          "weight": 6.7e-10,
+          "property": "yacht_07"
+        },
+        {
+          "weight": 3.38e-10,
+          "property": "yacht_08"
+        },
+        {
+          "weight": 1.7e-10,
+          "property": "yacht_09"
+        },
+        {
+          "weight": 8.6e-11,
+          "property": "yacht_10"
+        },
+        {
+          "weight": 0.104961437513,
+          "property": "jet"
+        },
+        {
+          "weight": 0.000444705419,
+          "property": "jet_02"
+        },
+        {
+          "weight": 1.884543e-06,
+          "property": "jet_03"
+        },
+        {
+          "weight": 7.985e-09,
+          "property": "jet_04"
+        },
+        {
+          "weight": 1.858e-09,
+          "property": "jet_05"
+        },
+        {
+          "weight": 9.48e-10,
+          "property": "jet_06"
+        },
+        {
+          "weight": 4.84e-10,
+          "property": "jet_07"
+        },
+        {
+          "weight": 2.47e-10,
+          "property": "jet_08"
+        },
+        {
+          "weight": 1.26e-10,
+          "property": "jet_09"
+        },
+        {
+          "weight": 6.4e-11,
+          "property": "jet_10"
+        },
+        {
+          "weight": 13.951964461186,
+          "property": "painting"
+        },
+        {
+          "weight": 0.053498659709,
+          "property": "painting_02"
+        },
+        {
+          "weight": 0.000204829604,
+          "property": "painting_03"
+        },
+        {
+          "weight": 7.84623e-07,
+          "property": "painting_04"
+        },
+        {
+          "weight": 3.228e-09,
+          "property": "painting_05"
+        },
+        {
+          "weight": 1.627e-09,
+          "property": "painting_06"
+        },
+        {
+          "weight": 8.2e-10,
+          "property": "painting_07"
+        },
+        {
+          "weight": 4.13e-10,
+          "property": "painting_08"
+        },
+        {
+          "weight": 2.08e-10,
+          "property": "painting_09"
+        },
+        {
+          "weight": 1.05e-10,
+          "property": "painting_10"
+        },
+        {
+          "weight": 21.339341674259,
+          "property": "watch"
+        },
+        {
+          "weight": 1.724183946784,
+          "property": "watch_02"
+        },
+        {
+          "weight": 0.006080548725,
+          "property": "watch_03"
+        },
+        {
+          "weight": 2.1461494e-05,
+          "property": "watch_04"
+        },
+        {
+          "weight": 7.5735e-08,
+          "property": "watch_05"
+        },
+        {
+          "weight": 2.396e-09,
+          "property": "watch_06"
+        },
+        {
+          "weight": 1.196e-09,
+          "property": "watch_07"
+        },
+        {
+          "weight": 5.97e-10,
+          "property": "watch_08"
+        },
+        {
+          "weight": 2.98e-10,
+          "property": "watch_09"
+        },
+        {
+          "weight": 1.49e-10,
+          "property": "watch_10"
+        },
+        {
+          "weight": 0.000152142974,
+          "property": "island"
+        },
+        {
+          "weight": 8.81426e-07,
+          "property": "island_02"
+        },
+        {
+          "weight": 5.106e-09,
+          "property": "island_03"
+        },
+        {
+          "weight": 1.827e-09,
+          "property": "island_04"
+        },
+        {
+          "weight": 9.69e-10,
+          "property": "island_05"
+        },
+        {
+          "weight": 5.14e-10,
+          "property": "island_06"
+        },
+        {
+          "weight": 2.73e-10,
+          "property": "island_07"
+        },
+        {
+          "weight": 1.45e-10,
+          "property": "island_08"
+        },
+        {
+          "weight": 7.7e-11,
+          "property": "island_09"
+        },
+        {
+          "weight": 4.1e-11,
+          "property": "island_10"
+        }
+      ]
+    },
+    "crypto": {
+      "name": "🪙 Криптокейс",
+      "price": 3000,
+      "drops": [
+        {
+          "weight": 55,
+          "crypto_value": 1000
+        },
+        {
+          "weight": 30,
+          "crypto_value": 4000
+        },
+        {
+          "weight": 12,
+          "crypto_value": 6500
+        },
+        {
+          "weight": 3,
+          "crypto_value": 12500
+        }
+      ]
+    }
+  },
+  "banking": {
+    "max_active": 5,
+    "minimum_deposit": 1000,
+    "maximum_deposit": 500000000,
+    "plans": {
+      "12": 0.003,
+      "24": 0.008,
+      "48": 0.02
+    },
+    "max_level": 10,
+    "deposit_limit_growth": 2,
+    "upgrade_money": 500000,
+    "upgrade_cost": {
+      "iron": 50000,
+      "gold": 7000,
+      "electronics": 2000
+    },
+    "upgrade_cost_growth": 1.8,
+    "early_withdraw_loss": 0.15
+  },
+  "mining": {
+    "card_price": 200000,
+    "card_cost": {
+      "electronics": 500,
+      "iron": 300
+    },
+    "max_level": 250,
+    "energy_per_card": 150,
+    "microcoins_per_card": 300000,
+    "level_bonus": 0.15,
+    "upgrade_money": 500000,
+    "upgrade_cost": {
+      "electronics": 2000,
+      "gold": 500
+    },
+    "cards_per_level": 1000
+  },
+  "casino": {
+    "timeout_seconds": 300,
+    "games": {
+      "dice": {
+        "name": "🎲 Чётное число",
+        "emoji": "🎲",
+        "payout": 1.9
+      },
+      "darts": {
+        "name": "🎯 В яблочко",
+        "emoji": "🎯",
+        "payout": 5.4
+      },
+      "slots": {
+        "name": "🎰 Три символа",
+        "emoji": "🎰",
+        "triple": 5,
+        "jackpot": 12,
+        "pair": 0.8
+      }
+    }
+  },
+  "residence": {
+    "levels": [
+      {
+        "name": "Уютный дом",
+        "price": 50000,
+        "image": "residence/level_01.png"
+      },
+      {
+        "name": "Второй этаж",
+        "price": 82500,
+        "image": "residence/level_02.png"
+      },
+      {
+        "name": "Балкон и терраса",
+        "price": 136124,
+        "image": "residence/level_03.png"
+      },
+      {
+        "name": "Ухоженный сад",
+        "price": 224606,
+        "image": "residence/level_04.png"
+      },
+      {
+        "name": "Личный гараж",
+        "price": 370600,
+        "image": "residence/level_05.png"
+      },
+      {
+        "name": "Открытый бассейн",
+        "price": 611490,
+        "image": "residence/level_06.png"
+      },
+      {
+        "name": "Фонтан",
+        "price": 1008959,
+        "image": "residence/level_07.png"
+      },
+      {
+        "name": "Домик охраны",
+        "price": 1664782,
+        "image": "residence/level_08.png"
+      },
+      {
+        "name": "Гостевой дом",
+        "price": 2746891,
+        "image": "residence/level_09.png"
+      },
+      {
+        "name": "Панорамный зал",
+        "price": 4532371,
+        "image": "residence/level_10.png"
+      },
+      {
+        "name": "Теннисный корт",
+        "price": 7478413,
+        "image": "residence/level_11.png"
+      },
+      {
+        "name": "Зимний сад",
+        "price": 12339381,
+        "image": "residence/level_12.png"
+      },
+      {
+        "name": "Кинотеатр",
+        "price": 20359979,
+        "image": "residence/level_13.png"
+      },
+      {
+        "name": "Спа-комплекс",
+        "price": 33593966,
+        "image": "residence/level_14.png"
+      },
+      {
+        "name": "Винный погреб",
+        "price": 55430043,
+        "image": "residence/level_15.png"
+      },
+      {
+        "name": "Вертолётная площадка",
+        "price": 91459572,
+        "image": "residence/level_16.png"
+      },
+      {
+        "name": "Кипарисовая аллея",
+        "price": 150908294,
+        "image": "residence/level_17.png"
+      },
+      {
+        "name": "Собственное озеро",
+        "price": 248998686,
+        "image": "residence/level_18.png"
+      },
+      {
+        "name": "Дворцовый парк",
+        "price": 410847832,
+        "image": "residence/level_19.png"
+      },
+      {
+        "name": "Президентский дворец",
+        "price": 677898923,
+        "image": "residence/level_20.png"
+      }
+    ]
+  },
+  "calculator": {
+    "aliases": {
+      "лесопилка": "lumber",
+      "лесопилки": "lumber",
+      "лесопилок": "lumber",
+      "лесорубок": "lumber",
+      "аэс": "nuclear",
+      "солнечная": "solar",
+      "солнечных": "solar",
+      "дома": "house",
+      "дом": "house",
+      "домов": "house",
+      "ферма": "farm",
+      "ферм": "farm",
+      "банк": "bank",
+      "танк": "tank",
+      "танков": "tank",
+      "истребитель": "fighter",
+      "истребителей": "fighter",
+      "вертолет": "helicopter",
+      "резиденция": "residence",
+      "резиденции": "residence",
+      "майнинг": "mining",
+      "майнинг-ферма": "mining",
+      "энергосеть": "energy",
+      "энергетика": "energy",
+      "разведка": "spies",
+      "киберцентр": "hackers",
+      "ракета": "rocket",
+      "ракет": "rocket"
+    }
+  },
+  "property_categories": {
+    "sportcar": {
+      "name": "Автомобили",
+      "emoji": "🚗"
+    },
+    "villa": {
+      "name": "Дома",
+      "emoji": "🏡"
+    },
+    "yacht": {
+      "name": "Яхты",
+      "emoji": "🛥"
+    },
+    "jet": {
+      "name": "Джеты",
+      "emoji": "🛩"
+    },
+    "painting": {
+      "name": "Картины",
+      "emoji": "🖼"
+    },
+    "watch": {
+      "name": "Часы",
+      "emoji": "⌚"
+    },
+    "island": {
+      "name": "Острова",
+      "emoji": "🏝"
+    }
+  },
+  "case_opening": {
+    "individual_threshold": 10,
+    "batch_samples": 5
+  },
+  "media": {
+    "max_side": 1280,
+    "jpeg_quality": 100,
+    "max_source_pixels": 25000000,
+    "caption_limit": 1024,
+    "parallel_prepares": 2
+  }
+}

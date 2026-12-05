@@ -1,0 +1,168 @@
+{
+  "business": {
+    "license_stage": 3,
+    "license_money": 750000000,
+    "license_land": 5000,
+    "base_revenue": 4500000,
+    "revenue_growth": 1.8,
+    "upgrade_money": 300000000,
+    "upgrade_money_growth": 1.8,
+    "upgrade_cost": {
+      "wood": 10000000,
+      "stone": 8000000,
+      "iron": 2000000,
+      "electronics": 300000,
+      "diamond": 50000
+    },
+    "upgrade_resource_growth": 1.8,
+    "upgrade_land": 1000,
+    "upgrade_land_growth": 1.2,
+    "base_workers": 1350,
+    "worker_growth": 1.5,
+    "training_money": 40000,
+    "minimum_free_civilians": 10000,
+    "salary_per_worker": 750,
+    "salary_period_hours": 6,
+    "salary_options": [
+      6,
+      12,
+      24,
+      48
+    ],
+    "salary_advance_hours": 48,
+    "salary_extended_hours": 72,
+    "resignation_grace_hours": 2,
+    "resignation_interval_hours": 0.5,
+    "resignation_share": 0.1,
+    "tax_rate": 0.2,
+    "tax_period_hours": 24,
+    "war_cash_loss_share": 0.4,
+    "war_cash_loss_cap_hours": 2,
+    "war_downtime_hours": 2,
+    "departments": {
+      "marketing": {
+        "name": "Маркетинговый",
+        "emoji": "📣",
+        "required": true,
+        "money_share": 0.6,
+        "effect": 0.15,
+        "description": "+15% к выручке"
+      },
+      "finance": {
+        "name": "Финансовый",
+        "emoji": "💼",
+        "required": true,
+        "money_share": 0.7,
+        "effect": 0.25,
+        "description": "−25% от ставки налога на прибыль"
+      },
+      "hr": {
+        "name": "Кадровый",
+        "emoji": "👥",
+        "required": true,
+        "money_share": 0.5,
+        "effect": 0.2,
+        "description": "−20% к зарплатам"
+      },
+      "security": {
+        "name": "Безопасности",
+        "emoji": "🛡",
+        "required": true,
+        "money_share": 0.8,
+        "effect": 1,
+        "description": "Полная защита бизнеса от поражения в войне"
+      },
+      "operations": {
+        "name": "Операционный",
+        "emoji": "⚙",
+        "required": false,
+        "money_share": 0.24,
+        "effect": 1,
+        "description": "Оплата зарплат вперёд до 72 часов"
+      }
+    },
+    "equipment_slots": 2,
+    "equipment_slots_per_level": 1,
+    "equipment_price_growth": 1.85,
+    "equipment_energy_growth": 1.25,
+    "equipment_level_offset": 1,
+    "equipment_production_bonus": 0.25,
+    "equipment_efficiency_bonus": 0.22,
+    "equipment_upgrade_share": 0.45,
+    "equipment_upgrade_growth": 1.6,
+    "equipment_upgrade_cost": {
+      "iron": 4000000,
+      "electronics": 150000
+    },
+    "equipment": {
+      "standard": {
+        "name": "Стандартное оборудование",
+        "emoji": "🛠",
+        "money": 10000000,
+        "income_share": 0.04,
+        "energy": 100
+      },
+      "modern": {
+        "name": "Современное оборудование",
+        "emoji": "⚙",
+        "money": 40000000,
+        "income_share": 0.12,
+        "energy": 180
+      },
+      "advanced": {
+        "name": "Передовое оборудование",
+        "emoji": "🤖",
+        "money": 160000000,
+        "income_share": 0.28,
+        "energy": 300
+      }
+    },
+    "energy_import_price": 3,
+    "energy_buffer_hours": 6,
+    "kits_per_worker_hour": 0.01,
+    "unsupplied_revenue": 0.4,
+    "kit_craft_cost": {
+      "wood": 60,
+      "iron": 20,
+      "electronics": 20
+    },
+    "deliveries": {
+      "urgent": {
+        "name": "Срочная поставка",
+        "emoji": "⚡",
+        "price": 45000,
+        "hours": 0,
+        "minimum": 1
+      },
+      "regular": {
+        "name": "Обычная поставка",
+        "emoji": "🚚",
+        "price": 25000,
+        "hours": 2,
+        "minimum": 1
+      },
+      "wholesale": {
+        "name": "Оптовая поставка",
+        "emoji": "📦",
+        "price": 17000,
+        "hours": 4,
+        "minimum": 1500
+      }
+    },
+    "pending_deliveries": 5,
+    "warehouse_capacity": 350,
+    "warehouse_capacity_growth": 1.5,
+    "warehouse_money": 75000000,
+    "warehouse_price_growth": 1.75,
+    "warehouse_cost": {
+      "wood": 3000000,
+      "stone": 2500000,
+      "iron": 600000
+    },
+    "warehouse_land": 50,
+    "warehouse_land_growth": 1.15,
+    "ranking_limit": 20,
+    "numeric_guard_exponent": 100,
+    "equipment_resale_share": 0.7
+  }
+}
